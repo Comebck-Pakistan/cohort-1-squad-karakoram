@@ -1,0 +1,60 @@
+<svg viewBox="0 0 1400 760" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1400" height="760" fill="#ffffff"/>
+
+  <text x="700" y="55" text-anchor="middle" font-size="34" font-weight="700" fill="#1a1a1a">How It Works — The Simple Version</text>
+  <text x="700" y="85" text-anchor="middle" font-size="16" fill="#666">What happens when a customer messages the bakery on WhatsApp</text>
+
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- Box 1: Customer -->
+  <rect x="40" y="230" width="260" height="180" rx="18" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="170" y="275" text-anchor="middle" font-size="40">💬</text>
+  <text x="170" y="310" text-anchor="middle" font-size="20" font-weight="700" fill="#1b5e20">Customer</text>
+  <text x="170" y="340" text-anchor="middle" font-size="14" fill="#2e5a2e">Sends a message</text>
+  <text x="170" y="360" text-anchor="middle" font-size="14" fill="#2e5a2e">on WhatsApp</text>
+
+  <line x1="300" y1="320" x2="368" y2="320" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Box 2: AI Brain -->
+  <rect x="370" y="210" width="280" height="220" rx="18" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2.5"/>
+  <text x="510" y="260" text-anchor="middle" font-size="40">🧠</text>
+  <text x="510" y="298" text-anchor="middle" font-size="20" font-weight="700" fill="#4a148c">The AI Assistant</text>
+  <text x="510" y="326" text-anchor="middle" font-size="14" fill="#5a2570">Reads the message,</text>
+  <text x="510" y="346" text-anchor="middle" font-size="14" fill="#5a2570">remembers past chats,</text>
+  <text x="510" y="366" text-anchor="middle" font-size="14" fill="#5a2570">and decides what to do</text>
+
+  <line x1="650" y1="320" x2="718" y2="320" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Box 3: Bakery Tools -->
+  <rect x="720" y="210" width="280" height="220" rx="18" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="860" y="260" text-anchor="middle" font-size="40">🗂️</text>
+  <text x="860" y="298" text-anchor="middle" font-size="20" font-weight="700" fill="#0d47a1">Bakery's Info &amp; Tools</text>
+  <text x="860" y="326" text-anchor="middle" font-size="14" fill="#1e4e8c">Checks the menu, stock,</text>
+  <text x="860" y="346" text-anchor="middle" font-size="14" fill="#1e4e8c">order status and</text>
+  <text x="860" y="366" text-anchor="middle" font-size="14" fill="#1e4e8c">customer details</text>
+
+  <line x1="1000" y1="320" x2="1068" y2="320" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Box 4: Reply -->
+  <rect x="1070" y="230" width="290" height="180" rx="18" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="1215" y="275" text-anchor="middle" font-size="40">✅</text>
+  <text x="1215" y="310" text-anchor="middle" font-size="20" font-weight="700" fill="#1b5e20">Reply Sent</text>
+  <text x="1215" y="340" text-anchor="middle" font-size="14" fill="#2e5a2e">A helpful answer goes back</text>
+  <text x="1215" y="360" text-anchor="middle" font-size="14" fill="#2e5a2e">to the customer on WhatsApp</text>
+
+  <!-- Owner connection: owner manages the tools/info box -->
+  <line x1="860" y1="578" x2="860" y2="432" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="700" y="580" width="320" height="140" rx="18" fill="#fff3e0" stroke="#e65100" stroke-width="2.5"/>
+  <text x="860" y="620" text-anchor="middle" font-size="34">🧑‍🍳</text>
+  <text x="860" y="652" text-anchor="middle" font-size="20" font-weight="700" fill="#bf360c">The Bakery Owner</text>
+  <text x="860" y="678" text-anchor="middle" font-size="14" fill="#8a3d0c">Manages menu, orders &amp; messages</text>
+  <text x="860" y="698" text-anchor="middle" font-size="14" fill="#8a3d0c">from a simple Dashboard (website)</text>
+
+  <text x="700" y="745" text-anchor="middle" font-size="14" fill="#888">See the other diagrams for how the Dashboard, the AI Brain, and the Databases work in more detail.</text>
+</svg>

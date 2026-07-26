@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1300 620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1300" height="620" fill="#ffffff"/>
+
+  <text x="650" y="55" text-anchor="middle" font-size="34" font-weight="700" fill="#1a1a1a">Database — Where Information Lives</text>
+  <text x="650" y="85" text-anchor="middle" font-size="16" fill="#666">Three simple "storage boxes" behind the scenes</text>
+
+  <!-- Box 1: PostgreSQL -->
+  <rect x="60" y="150" width="360" height="380" rx="18" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="240" y="205" text-anchor="middle" font-size="40">🗄️</text>
+  <text x="240" y="245" text-anchor="middle" font-size="19" font-weight="700" fill="#0d47a1">Main Database</text>
+  <text x="240" y="268" text-anchor="middle" font-size="13" fill="#1e4e8c">(PostgreSQL)</text>
+  <text x="240" y="305" text-anchor="middle" font-size="14" fill="#0d47a1">The permanent records —</text>
+  <text x="240" y="326" text-anchor="middle" font-size="14" fill="#0d47a1">the "filing cabinet"</text>
+  <g font-size="13" fill="#1e4e8c">
+    <text x="240" y="365" text-anchor="middle">• Customers</text>
+    <text x="240" y="390" text-anchor="middle">• Orders</text>
+    <text x="240" y="415" text-anchor="middle">• Inventory</text>
+    <text x="240" y="440" text-anchor="middle">• Payments</text>
+    <text x="240" y="465" text-anchor="middle">• Business settings</text>
+    <text x="240" y="490" text-anchor="middle">• Conversation logs</text>
+  </g>
+
+  <!-- Box 2: ChromaDB -->
+  <rect x="470" y="150" width="360" height="380" rx="18" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2.5"/>
+  <text x="650" y="205" text-anchor="middle" font-size="40">🔍</text>
+  <text x="650" y="245" text-anchor="middle" font-size="19" font-weight="700" fill="#4a148c">Smart Search Memory</text>
+  <text x="650" y="268" text-anchor="middle" font-size="13" fill="#5a2570">(ChromaDB)</text>
+  <text x="650" y="305" text-anchor="middle" font-size="14" fill="#4a148c">Helps the AI quickly find</text>
+  <text x="650" y="326" text-anchor="middle" font-size="14" fill="#4a148c">the right answer</text>
+  <g font-size="13" fill="#5a2570">
+    <text x="650" y="365" text-anchor="middle">• Menu details</text>
+    <text x="650" y="390" text-anchor="middle">• FAQs</text>
+    <text x="650" y="415" text-anchor="middle">• Business policies</text>
+    <text x="650" y="440" text-anchor="middle">• Documents &amp; notes</text>
+  </g>
+
+  <!-- Box 3: Redis -->
+  <rect x="880" y="150" width="360" height="380" rx="18" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+  <text x="1060" y="205" text-anchor="middle" font-size="40">⚡</text>
+  <text x="1060" y="245" text-anchor="middle" font-size="19" font-weight="700" fill="#b71c1c">Quick Memory</text>
+  <text x="1060" y="268" text-anchor="middle" font-size="13" fill="#8e1616">(Redis)</text>
+  <text x="1060" y="305" text-anchor="middle" font-size="14" fill="#b71c1c">Remembers what's</text>
+  <text x="1060" y="326" text-anchor="middle" font-size="14" fill="#b71c1c">happening right now</text>
+  <g font-size="13" fill="#8e1616">
+    <text x="1060" y="365" text-anchor="middle">• Current conversation</text>
+    <text x="1060" y="390" text-anchor="middle">• Active sessions</text>
+    <text x="1060" y="415" text-anchor="middle">• Temporary data</text>
+  </g>
+
+  <text x="650" y="595" text-anchor="middle" font-size="14" fill="#888">Think of it as: a filing cabinet, a smart search helper, and a sticky note pad</text>
+</svg>

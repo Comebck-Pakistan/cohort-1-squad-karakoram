@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1300 800" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1300" height="800" fill="#ffffff"/>
+
+  <text x="650" y="55" text-anchor="middle" font-size="34" font-weight="700" fill="#1a1a1a">Frontend — The Owner's Dashboard</text>
+  <text x="650" y="85" text-anchor="middle" font-size="16" fill="#666">What the bakery owner sees and controls on the website</text>
+
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e65100"/>
+    </marker>
+  </defs>
+
+  <!-- Center box -->
+  <rect x="480" y="330" width="340" height="150" rx="18" fill="#fff3e0" stroke="#e65100" stroke-width="3"/>
+  <text x="650" y="380" text-anchor="middle" font-size="34">💻</text>
+  <text x="650" y="415" text-anchor="middle" font-size="21" font-weight="700" fill="#bf360c">Owner's Dashboard</text>
+  <text x="650" y="440" text-anchor="middle" font-size="14" fill="#8a3d0c">A website the owner logs into</text>
+  <text x="650" y="460" text-anchor="middle" font-size="14" fill="#8a3d0c">to run the bakery</text>
+
+  <!-- Surrounding feature boxes -->
+  <!-- Top-left: Menu Management -->
+  <rect x="60" y="120" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="195" y="163" text-anchor="middle" font-size="30">📖</text>
+  <text x="195" y="195" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Menu Management</text>
+  <text x="195" y="218" text-anchor="middle" font-size="13" fill="#1e4e8c">Add items, update prices,</text>
+  <text x="195" y="236" text-anchor="middle" font-size="13" fill="#1e4e8c">mark things sold out</text>
+  <line x1="330" y1="240" x2="500" y2="345" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Top-right: Orders Management -->
+  <rect x="970" y="120" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="1105" y="163" text-anchor="middle" font-size="30">🧾</text>
+  <text x="1105" y="195" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Orders Management</text>
+  <text x="1105" y="218" text-anchor="middle" font-size="13" fill="#1e4e8c">See new orders, update</text>
+  <text x="1105" y="236" text-anchor="middle" font-size="13" fill="#1e4e8c">status, view order history</text>
+  <line x1="970" y1="240" x2="800" y2="345" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Mid-left: Inventory -->
+  <rect x="20" y="330" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="155" y="373" text-anchor="middle" font-size="30">📦</text>
+  <text x="155" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Inventory</text>
+  <text x="155" y="428" text-anchor="middle" font-size="13" fill="#1e4e8c">Track stock and daily</text>
+  <text x="155" y="446" text-anchor="middle" font-size="13" fill="#1e4e8c">available quantities</text>
+  <line x1="290" y1="400" x2="478" y2="400" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Mid-right: Delivery & Business Settings -->
+  <rect x="1010" y="330" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="1145" y="373" text-anchor="middle" font-size="30">⚙️</text>
+  <text x="1145" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Business Settings</text>
+  <text x="1145" y="428" text-anchor="middle" font-size="13" fill="#1e4e8c">Delivery areas, charges,</text>
+  <text x="1145" y="446" text-anchor="middle" font-size="13" fill="#1e4e8c">opening hours &amp; policies</text>
+  <line x1="1010" y1="400" x2="822" y2="400" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Bottom-left: Analytics -->
+  <rect x="60" y="540" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="195" y="583" text-anchor="middle" font-size="30">📊</text>
+  <text x="195" y="615" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Reports &amp; Analytics</text>
+  <text x="195" y="638" text-anchor="middle" font-size="13" fill="#1e4e8c">Daily sales, popular items,</text>
+  <text x="195" y="656" text-anchor="middle" font-size="13" fill="#1e4e8c">customer satisfaction</text>
+  <line x1="330" y1="560" x2="500" y2="460" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Bottom-right: Broadcast Messages -->
+  <rect x="970" y="540" width="270" height="140" rx="16" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="1105" y="583" text-anchor="middle" font-size="30">📣</text>
+  <text x="1105" y="615" text-anchor="middle" font-size="17" font-weight="700" fill="#0d47a1">Broadcast Messages</text>
+  <text x="1105" y="638" text-anchor="middle" font-size="13" fill="#1e4e8c">Send offers or updates</text>
+  <text x="1105" y="656" text-anchor="middle" font-size="13" fill="#1e4e8c">to many customers at once</text>
+  <line x1="970" y1="560" x2="800" y2="460" stroke="#e65100" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <text x="650" y="750" text-anchor="middle" font-size="14" fill="#888">Built with: Next.js (the website the owner uses)</text>
+</svg>
